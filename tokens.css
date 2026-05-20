@@ -1,0 +1,97 @@
+/* Hallmark · tokens.css · Theme: Bloom (atmospheric)
+ * Axes: paper-band=dark · display-style=geometric-sans + italic-serif accent · accent-hue=cool-chromatic (violet/indigo)
+ * Locked. Page CSS must reference these by name — never inline OKLCH / hex.
+ */
+
+:root {
+  /* — Paper / ink — */
+  --color-paper:        oklch(13% 0.012 270);   /* deep blue-black */
+  --color-paper-1:      oklch(16% 0.015 270);   /* card / panel base */
+  --color-paper-2:      oklch(20% 0.018 270);   /* hover */
+  --color-paper-3:      oklch(26% 0.020 270);   /* active */
+  --color-hairline:     oklch(30% 0.015 270 / 0.55);
+  --color-hairline-soft:oklch(40% 0.015 270 / 0.18);
+
+  --color-ink:          oklch(97% 0.004 270);   /* primary text */
+  --color-ink-2:        oklch(82% 0.010 270);   /* secondary text */
+  --color-ink-3:        oklch(64% 0.012 270);   /* tertiary / meta */
+  --color-ink-4:        oklch(48% 0.010 270);   /* placeholder, faint */
+
+  /* — Accent (bloom) — */
+  --color-accent:       oklch(72% 0.18  295);   /* violet bloom */
+  --color-accent-soft:  oklch(78% 0.13  295);
+  --color-accent-glow:  oklch(70% 0.22  295 / 0.42);
+  --color-accent-2:     oklch(74% 0.15  240);   /* indigo bloom */
+  --color-accent-3:     oklch(80% 0.12  20);    /* warm bloom (used once, sparingly) */
+
+  --color-focus:        oklch(86% 0.16  295);
+
+  /* — Decorative gradient stops (lifted, not inlined) — */
+  --grad-bg-1:          oklch(22% 0.05  295 / 0.55);
+  --grad-bg-2:          oklch(20% 0.04  240 / 0.40);
+  --grad-card-top:      oklch(17% 0.014 270 / 0.7);
+  --grad-card-bot:      oklch(14% 0.012 270 / 0.5);
+  --grad-card-top-hov:  oklch(20% 0.018 270 / 0.85);
+  --grad-card-bot-hov:  oklch(15% 0.012 270 / 0.6);
+  --grad-contact-top:   oklch(18% 0.025 295 / 0.8);
+  --grad-contact-bot:   oklch(14% 0.014 270 / 0.7);
+  --grad-cursor:        oklch(80% 0.18  295 / 0.18);
+  --grad-aurora-1:      oklch(58% 0.22  295);
+  --grad-aurora-2:      oklch(56% 0.18  240);
+  --grad-aurora-3:      oklch(60% 0.16  320);
+  --grad-sheet:         oklch(13% 0.012 270 / 0.96);
+  --grad-pill:          oklch(15% 0.012 270 / 0.72);
+  --grad-pill-inset:    oklch(100% 0 0 / 0.04);
+  --grad-pill-shadow:   oklch(0% 0 0 / 0.6);
+
+  /* — Fonts (2 + 1) — */
+  --font-display: var(--font-geist), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-body:    var(--font-geist), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-accent:  var(--font-instrument), "Iowan Old Style", Georgia, serif;
+  --font-mono:    var(--font-geist-mono), ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* — Type scale — */
+  --text-meta:        0.75rem;     /* 12px — eyebrows / labels */
+  --text-sm:          0.875rem;
+  --text-base:        1rem;
+  --text-md:          1.125rem;
+  --text-lg:          1.25rem;
+  --text-xl:          1.5rem;
+  --text-2xl:         1.875rem;
+  --text-3xl:         2.25rem;
+  --text-4xl:         3rem;
+  --text-display-s:   clamp(2.75rem, 5vw + 1rem, 4.5rem);
+  --text-display:     clamp(3.5rem, 8vw + 1rem, 7.5rem);
+
+  /* — Spacing (4pt scale) — */
+  --space-2xs: 0.25rem;
+  --space-xs:  0.5rem;
+  --space-sm:  0.75rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2.25rem;
+  --space-2xl: 3.5rem;
+  --space-3xl: 5.5rem;
+  --space-4xl: 8rem;
+
+  /* — Radius — */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  /* — Rules — */
+  --rule-hair: 1px solid var(--color-hairline-soft);
+  --rule-line: 1px solid var(--color-hairline);
+
+  /* — Motion — */
+  --dur-1: 120ms;
+  --dur-2: 220ms;
+  --dur-3: 420ms;
+  --dur-4: 720ms;
+  --dur-aurora: 28s;
+  --ease-out:    cubic-bezier(0.22, 0.61, 0.36, 1);
+  --ease-in:     cubic-bezier(0.42, 0,    1,    1);
+  --ease-in-out: cubic-bezier(0.65, 0,    0.35, 1);
+}
