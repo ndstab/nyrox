@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
 const geist = Geist({
@@ -12,18 +12,11 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   display: "swap",
 });
-const instrument = Instrument_Serif({
-  subsets: ["latin"],
-  weight: "400",
-  style: ["normal", "italic"],
-  variable: "--font-instrument",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
-  title: "Nyrox — AI that ships",
+  title: "Nyrox — Robot foundation models and world models",
   description:
-    "Nyrox is a small studio building agentic workflows, MCP servers, chatbots, and the real software underneath. For teams who want results, not roadmaps.",
+    "Nyrox trains the models that let robots see, predict, and act: vision-language-action policies, learned world models, and the data engine underneath them.",
 };
 
 export default function RootLayout({
@@ -32,10 +25,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html
-      lang="en"
-      className={`${geist.variable} ${geistMono.variable} ${instrument.variable}`}
-    >
+    <html lang="en" className={`${geist.variable} ${geistMono.variable}`}>
       <body>{children}</body>
     </html>
   );

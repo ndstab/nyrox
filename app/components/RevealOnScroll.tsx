@@ -4,9 +4,7 @@ import { useEffect } from "react";
 
 export default function RevealOnScroll() {
   useEffect(() => {
-    const reduce = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
-    ).matches;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const els = document.querySelectorAll<HTMLElement>(".reveal");
 
     if (reduce) {
@@ -23,11 +21,11 @@ export default function RevealOnScroll() {
           }
         });
       },
-      { rootMargin: "0px 0px -10% 0px", threshold: 0.08 }
+      { rootMargin: "0px 0px -8% 0px", threshold: 0.06 }
     );
 
     els.forEach((el, i) => {
-      el.style.transitionDelay = `${Math.min(i * 40, 240)}ms`;
+      el.style.transitionDelay = `${Math.min((i % 4) * 60, 240)}ms`;
       io.observe(el);
     });
 
